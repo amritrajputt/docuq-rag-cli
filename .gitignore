@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+jspm_packages/
+web_modules/
+
+# Local configuration / API keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Databases and persistent data
+qdrant_data/
+chroma_data/
+
+# Temporary files and logs
+*.log
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Generated visualizer output
+visualize.html
