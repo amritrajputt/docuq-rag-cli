@@ -39,3 +39,7 @@ async function main() {
 }
 
 main();
+
+function add(a,b){
+  return a+b
+}
