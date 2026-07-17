@@ -39,3 +39,7 @@ async function main() {
 }
 
 main();
+
+function add(a:number,b:number):Number{
+  return a+b
+}
